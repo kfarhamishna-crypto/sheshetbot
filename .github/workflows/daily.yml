@@ -1,0 +1,30 @@
+name: daily-coach
+
+# מתי רץ:
+#  - cron יומי. GitHub Actions עובד בשעון UTC.
+#    ישראל היא UTC+3 בקיץ (IDT) ו-UTC+2 בחורף (IST).
+#    04:00 UTC = 07:00 בקיץ / 06:00 בחורף.
+#  - workflow_dispatch מאפשר הרצה ידנית מלשונית Actions (כפתור "Run workflow").
+on:
+  schedule:
+    - cron: "0 4 * * *"
+  workflow_dispatch:
+
+jobs:
+  coach:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run coach
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python coach.py

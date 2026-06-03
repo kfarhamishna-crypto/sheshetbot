@@ -1,0 +1,42 @@
+{
+  "owner": "אושרי",
+  "language": "he",
+  "timezone": "Asia/Jerusalem",
+  "projects": [
+    {
+      "name": "תוכנית לימודים משנה (כפר המשנה)",
+      "status": "בפיתוח פעיל",
+      "priority": "גבוה",
+      "next_action": "עיצוב ואפיון מחדש של המסכים + עדכון מצגת מסך בצלאל",
+      "blocker": "המרת MP4 לוידאו הפתיחה"
+    },
+    {
+      "name": "הטמעת לומדה ב-hamelamdim",
+      "status": "ממתין לפגישה",
+      "priority": "גבוה",
+      "next_action": "הכנת 6 שאלות לפגישת הספק-לקוח (WordPress)",
+      "blocker": "תיאום מול הלקוח"
+    },
+    {
+      "name": "ClaudeAgent (אפליקציית Android לצ'אט עם Claude)",
+      "status": "ממתין למפתח API",
+      "priority": "בינוני",
+      "next_action": "הרשמה ל-Anthropic API והחלפת המפתח ב-app/build.gradle",
+      "blocker": "אין מפתח Anthropic API פעיל"
+    },
+    {
+      "name": "סנכרון משימות טלפון ↔ קלוד",
+      "status": "פתוח",
+      "priority": "גבוה",
+      "next_action": "להגיע למצב שניהול משימות עובד מהטלפון ללא העלאה ידנית",
+      "blocker": "באג נתיב ב-דוח_משימות.ps1"
+    },
+    {
+      "name": "ספר קומיקס — עוזי סוכות",
+      "status": "פתוח",
+      "priority": "בינוני",
+      "next_action": "השלמת כתיבה + ישיבת הלכות, ואז ישיבת פריימים עם אורי",
+      "blocker": "תלוי בהשלמת הכתיבה"
+    }
+  ]
+}
